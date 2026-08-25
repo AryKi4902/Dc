@@ -1,0 +1,2 @@
+worker: python test.py
+
